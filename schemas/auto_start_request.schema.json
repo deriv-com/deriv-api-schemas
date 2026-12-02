@@ -45,45 +45,9 @@
           "enum": ["stake"]
         },
         "contract_type": {
-          "description": "A valid contract type",
+          "description": "A contract type consisting of 1 to 32 uppercase ASCII letters",
           "type": "string",
-          "enum": [
-            "HIGHER",
-            "LOWER",
-            "ACCU",
-            "ASIAND",
-            "ASIANU",
-            "CALL",
-            "CALLE",
-            "DIGITDIFF",
-            "DIGITEVEN",
-            "DIGITMATCH",
-            "DIGITODD",
-            "DIGITOVER",
-            "DIGITUNDER",
-            "EXPIRYMISS",
-            "EXPIRYMISSE",
-            "EXPIRYRANGE",
-            "EXPIRYRANGEE",
-            "MULTDOWN",
-            "MULTUP",
-            "NOTOUCH",
-            "ONETOUCH",
-            "PUT",
-            "PUTE",
-            "RANGE",
-            "RESETCALL",
-            "RESETPUT",
-            "RUNHIGH",
-            "RUNLOW",
-            "TICKHIGH",
-            "TICKLOW",
-            "TURBOSLONG",
-            "TURBOSSHORT",
-            "UPORDOWN",
-            "VANILLALONGCALL",
-            "VANILLALONGPUT"
-          ]
+          "pattern": "^[A-Z]{1,32}$"
         },
         "currency": {
           "description": "The account-holder's currency",
@@ -142,7 +106,7 @@
       "pattern": "^\\w{1,64}$"
     },
     "strategy_parameters": {
-      "description": "Parameters specific to the selected strategy (e.g. martingale multiplier, max rounds)",
+      "description": "Parameters for the selected strategy. Use the `parameters` schema returned by `auto_list_strategies` for the matching `strategy_id`.",
       "type": "object"
     },
     "subscribe": {

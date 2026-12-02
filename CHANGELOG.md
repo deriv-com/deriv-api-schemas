@@ -6,6 +6,16 @@ Newest first. Entries are added automatically by the publish workflow.
 
 <!-- changelog-entries -->
 
+## production_v20261202_0 — 2026-12-02
+
+_Schema changes since `production_v20261127_0`_
+
+### Changed schema files
+
+- `auto_start_request.schema.json`
+
+[Release](https://github.com/deriv-com/deriv-api-schemas/releases/tag/production_v20261202_0)
+
 ## production_v20261125_0 — 2026-11-26
 
 _Schema changes since `production_v20261122_0`_
