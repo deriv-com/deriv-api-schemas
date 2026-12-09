@@ -13,7 +13,7 @@
       "enum": [1]
     },
     "amount": {
-      "description": "[Optional] Proposed contract payout or stake.",
+      "description": "[Optional] Proposed contract stake.",
       "type": "number",
       "minimum": 0
     },
@@ -28,9 +28,10 @@
       "pattern": "^(?=.{1,20}$)[+-]?[0-9]+\\.?[0-9]*$"
     },
     "basis": {
-      "description": "[Optional] Indicates type of the `amount`.",
+      "description": "[Optional] The only supported basis is `stake`, which is also the default.",
       "type": "string",
-      "enum": ["payout", "stake"]
+      "default": "stake",
+      "enum": ["stake"]
     },
     "cancellation": {
       "description": "Cancellation duration option (only for `MULTUP` and `MULTDOWN` contracts).",

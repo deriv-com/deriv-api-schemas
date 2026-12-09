@@ -18,7 +18,7 @@
       "enum": [1]
     },
     "count": {
-      "description": "[Optional] An upper limit on ticks to receive.",
+      "description": "[Optional] An upper limit on ticks to receive. The server may cap this limit and return fewer ticks than requested, the caller should be prepared to make multiple requests to get all the ticks it needs.",
       "type": "integer",
       "default": "1000"
     },

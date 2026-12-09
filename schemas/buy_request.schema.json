@@ -20,7 +20,7 @@
       "required": ["contract_type", "currency", "underlying_symbol"],
       "properties": {
         "amount": {
-          "description": "[Optional] Proposed payout or stake value",
+          "description": "[Optional] Proposed contract stake.",
           "type": "number",
           "minimum": 0
         },
@@ -35,9 +35,10 @@
           "pattern": "^(?=.{1,20}$)[+-]?[0-9]+\\.?[0-9]*$"
         },
         "basis": {
-          "description": "[Optional] Indicates whether amount is 'payout' or 'stake' for binary options.",
+          "description": "[Optional] The only supported basis is `stake`, which is also the default.",
           "type": "string",
-          "enum": ["payout", "stake"]
+          "default": "stake",
+          "enum": ["stake"]
         },
         "cancellation": {
           "description": "Cancellation duration option (only for `MULTUP` and `MULTDOWN` contracts).",
